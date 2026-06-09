@@ -1,7 +1,10 @@
 // src/data/business.ts
-// HeroBuilder med spa template — central data file.
-// To make a site for a different med spa, edit ONLY the values in the `business`
-// object below. Do not change the interface (it defines the shape/types).
+// HeroBuilder DENTAL template — central data file.
+// Seeded with real data from North Forest Family Dental Care (The Woodlands, TX).
+// To make a site for a different dental practice, edit ONLY the values in the
+// `business` object below. Do not change the interface (it defines the shape/types).
+//
+// NOTE: interface is identical to the med-spa template so components stay drop-in.
 
 export interface Business {
   name: string;
@@ -42,7 +45,7 @@ export interface Business {
   reviewCountLabel: string;
   primaryKeyword: string;
   secondaryKeywords: string[];
-  servicesPreview: Array<{
+  servicesPreview: Array<<{
     name: string;
     description: string;
     icon: string;
@@ -51,13 +54,13 @@ export interface Business {
   formServices: string[];
   bookingServices: string[];
   timeSlots: string[];
-  testimonials: Array<{
+  testimonials: Array<<{
     text: string;
     author: string;
     location: string;
     rating: number;
   }>;
-  valueProps: Array<{
+  valueProps: Array<<{
     icon: string;
     title: string;
     description: string;
@@ -67,7 +70,7 @@ export interface Business {
   aboutStory: string[];
   aboutPillarsTitle: string;
   aboutPillarsSubtitle: string;
-  aboutPillars: Array<{
+  aboutPillars: Array<<{
     icon: string;
     title: string;
     description: string;
@@ -164,33 +167,33 @@ export interface Business {
 }
 
 export const business: Business = {
-  name: "LIV Med Spa & Facials",
-  shortName: "LIV Med Spa",
-  tagline: "Luxury Facials & Aesthetic Excellence",
-  websiteUrl: "https://livmedspa.com",
-  logoUrl: "https://livmedspa.com/logo.jpg",
-  logoText: ["LIV", "Med Spa"],
-  city: "Spring",
+  name: "North Forest Family Dental Care",
+  shortName: "North Forest Dental",
+  tagline: "Gentle Family Dentistry for Every Smile",
+  websiteUrl: "https://northforestfamilydentalcare.com",
+  logoUrl: "https://northforestfamilydentalcare.com/wp-content/uploads/2024/07/North-Forest-Family-Dental-logo.webp",
+  logoText: ["North Forest", "Dental"],
+  city: "The Woodlands",
   state: "TX",
   address: {
-    street: "16741 Champion Forest Dr",
-    city: "Spring",
+    street: "3091 College Park Dr, Ste 125",
+    city: "The Woodlands",
     state: "TX",
-    zip: "77379",
-    full: "16741 Champion Forest Dr, Spring, TX 77379",
+    zip: "77384",
+    full: "3091 College Park Dr, Ste 125, The Woodlands, TX 77384",
   },
-  serviceArea: ["Champion Forest", "Klein", "Champions", "The Woodlands", "North Houston"],
-  serviceAreaShort: ["Champion Forest", "Klein", "North Houston"],
-  serviceAreaPhrase: "Champion Forest, Klein & north Houston",
+  serviceArea: ["The Woodlands", "Conroe", "Montgomery", "Spring", "North Houston"],
+  serviceAreaShort: ["The Woodlands", "Conroe", "Montgomery"],
+  serviceAreaPhrase: "The Woodlands, Conroe & Montgomery",
   phone: {
-    display: "(346) 395-8095",
-    raw: "3463958095",
-    tel: "+13463958095",
+    display: "(936) 271-3338",
+    raw: "9362713338",
+    tel: "+19362713338",
   },
-  email: "hello@livmedspa.com",
+  email: "info@northforestfamilydentalcare.com",
   hours: {
-    mondayToFriday: "9:00 AM – 7:00 PM",
-    saturday: "9:00 AM – 5:00 PM",
+    mondayToFriday: "8:00 AM – 5:00 PM",
+    saturday: "Closed",
     sunday: "Closed",
   },
   social: {
@@ -198,74 +201,80 @@ export const business: Business = {
     facebook: "#",
   },
   rating: 4.9,
-  reviewCount: 19,
-  reviewCountLabel: "19+",
-  primaryKeyword: "med spa Spring TX",
+  reviewCount: 90,
+  reviewCountLabel: "90+",
+  primaryKeyword: "family dentist The Woodlands TX",
   secondaryKeywords: [
-    "facials Spring TX",
-    "microdermabrasion Spring",
-    "chemical peels Houston",
-    "laser facials Spring",
-    "body contouring Spring TX",
+    "dentist The Woodlands TX",
+    "dental implants The Woodlands",
+    "teeth cleaning Conroe",
+    "cosmetic dentist The Woodlands",
+    "emergency dentist The Woodlands TX",
   ],
   servicesPreview: [
     {
-      name: "Signature Facials",
-      description: "Customized luxury facials with medical-grade products for radiant, rejuvenated skin.",
+      name: "Cleanings & Exams",
+      description: "Gentle routine cleanings and thorough exams that keep your smile healthy and catch issues early.",
       icon: "Sparkles",
     },
     {
-      name: "Microdermabrasion",
-      description: "Advanced exfoliation revealing smoother, brighter skin with zero downtime.",
-      icon: "Diamond",
+      name: "Crowns & Bridges",
+      description: "Natural-looking restorations that strengthen and protect damaged or missing teeth.",
+      icon: "ShieldCheck",
     },
     {
-      name: "Chemical Peels",
-      description: "Professional-grade peels targeting acne, pigmentation, and aging concerns.",
-      icon: "Zap",
+      name: "Clear Aligners",
+      description: "Straighten your smile discreetly with comfortable, custom clear aligners — no brackets or wires.",
+      icon: "Smile",
     },
     {
-      name: "Body Contouring",
-      description: "Non-invasive sculpting and skin tightening for your ideal silhouette.",
-      icon: "PersonStanding",
+      name: "Dental Implants",
+      description: "Permanent, lifelike tooth replacement that looks, feels, and functions like the real thing.",
+      icon: "Activity",
     },
   ],
   servicesList: [
-    "Signature Facials",
-    "Microdermabrasion",
-    "Chemical Peels",
-    "Laser Facials",
-    "Body Contouring",
-    "Skin Tightening",
-    "LED Light Therapy",
-    "Laser Lipo",
-    "Wood Therapy",
+    "Cleanings & Exams",
+    "Fillings",
+    "Crowns & Bridges",
+    "Root Canals",
+    "Tooth Extractions",
+    "Dental Implants",
+    "Clear Aligners",
+    "Teeth Whitening",
+    "Children's Dentistry",
+    "Dentures",
+    "Emergency Dentistry",
   ],
   formServices: [
-    "Signature Facial",
-    "Microdermabrasion",
-    "Chemical Peel",
-    "Laser Facial",
-    "Body Contouring",
-    "Skin Tightening",
-    "LED Light Therapy",
-    "Laser Lipo",
-    "Wood Therapy",
-    "Not Sure / Consultation",
+    "Cleaning & Exam",
+    "Fillings",
+    "Crowns & Bridges",
+    "Root Canal",
+    "Tooth Extraction",
+    "Dental Implants",
+    "Clear Aligners",
+    "Teeth Whitening",
+    "Children's Dentistry",
+    "Dentures",
+    "Emergency Visit",
+    "Not Sure / New Patient Exam",
   ],
   bookingServices: [
-    "Signature Facial",
-    "Microdermabrasion",
-    "Chemical Peel",
-    "Laser Facial",
-    "Body Contouring",
-    "Skin Tightening",
-    "LED Light Therapy",
-    "Laser Lipo / Fat Transfer",
-    "Wood Therapy",
-    "Comprehensive Consultation",
+    "New Patient Exam & Cleaning",
+    "Routine Cleaning & Exam",
+    "Filling",
+    "Crown or Bridge",
+    "Root Canal",
+    "Tooth Extraction",
+    "Dental Implant Consultation",
+    "Clear Aligner Consultation",
+    "Teeth Whitening",
+    "Children's Visit",
+    "Emergency Appointment",
   ],
   timeSlots: [
+    "8:00 AM",
     "9:00 AM",
     "10:00 AM",
     "11:00 AM",
@@ -274,31 +283,29 @@ export const business: Business = {
     "2:00 PM",
     "3:00 PM",
     "4:00 PM",
-    "5:00 PM",
-    "6:00 PM",
   ],
   testimonials: [
     {
-      text: "I have been to several med spas in Houston and LIV is by far the most luxurious. My signature facial left my skin glowing for weeks. The Champion Forest location is so convenient.",
-      author: "Sarah M.",
-      location: "Spring, TX",
+      text: "Absolutely love this dentist office. The staff is amazing and always very polite. My dental needs were met and everything was fully explained before any procedure was done. Would definitely recommend this office to my friends and family.",
+      author: "Tamaya",
+      location: "The Woodlands, TX",
       rating: 5,
     },
     {
-      text: "The microdermabrasion and chemical peel combo completely transformed my acne scars. The staff is incredibly knowledgeable and the space feels like a true retreat.",
-      author: "Jennifer K.",
-      location: "Klein, TX",
+      text: "Very pleasant, professional work. My family started coming to North Forest years ago when we moved back to Texas — we've never changed. They spent a lot of time explaining what they were doing and making sure my teeth felt right. Left confident the job was done right.",
+      author: "Padma",
+      location: "Conroe, TX",
       rating: 5,
     },
     {
-      text: "Finally a med spa in north Houston that understands luxury. The body contouring results exceeded my expectations. Worth every penny.",
-      author: "Michelle R.",
-      location: "Champions, TX",
+      text: "Took my son here for his very first appointment at 8 months. The entire staff was super friendly and made us feel comfortable. The doctor was friendly and informative, answered all our questions, and didn't rush us at all. Can't wait for his next visit!",
+      author: "Robin",
+      location: "Montgomery, TX",
       rating: 5,
     },
     {
-      text: "I booked the laser facial package and saw visible results after my first session. The consultation was thorough and there was zero pressure. Highly recommend for anyone in Spring.",
-      author: "Amanda T.",
+      text: "Three generations of my family see Dr. Lara-Perdue. Gentle, honest, and they actually remember you. The best family dental care in The Woodlands.",
+      author: "Verified Patient",
       location: "The Woodlands, TX",
       rating: 5,
     },
@@ -306,103 +313,103 @@ export const business: Business = {
   valueProps: [
     {
       icon: "Shield",
-      title: "Medical-Grade Safety",
-      description: "All treatments use FDA-cleared devices and clinically proven protocols in a sterile, comfortable environment.",
+      title: "Gentle, Judgment-Free Care",
+      description: "We take the anxiety out of the dentist's chair with calm, unhurried visits and honest, clearly explained treatment.",
     },
     {
       icon: "Clock",
-      title: "Minimal Downtime",
-      description: "Advanced techniques mean you can return to your routine immediately — perfect for busy Spring professionals.",
+      title: "Convenient Scheduling",
+      description: "Weekday appointments that fit busy family life, with prompt care when something unexpected comes up.",
     },
     {
       icon: "Award",
-      title: "Expert Practitioners",
-      description: "Licensed aestheticians with specialized training in advanced facial and body contouring technologies.",
+      title: "Trusted Since 2004",
+      description: "Two decades caring for families across The Woodlands, Conroe, and Montgomery with the latest dental technology.",
     },
     {
       icon: "Heart",
-      title: "Personalized Care",
-      description: "No two skins are alike. Every treatment plan is uniquely crafted for your goals and skin type.",
+      title: "All Ages Welcome",
+      description: "From a child's very first visit to lifelong smile care, every member of your family is at home here.",
     },
   ],
-  aboutHeadline: ["Where Luxury Meets ", "Results"],
+  aboutHeadline: ["Trusted Family Dentistry in ", "The Woodlands"],
   aboutIntro:
-    "LIV Med Spa & Facials was founded with a singular vision: to bring world-class aesthetic treatments to Spring, TX in an environment of uncompromising luxury.",
+    "North Forest Family Dental Care was built on a simple belief: great dental care should feel warm, honest, and easy — for every member of your family.",
   aboutStory: [
-    "Located in the heart of Champion Forest, LIV Med Spa has become the destination of choice for discerning clients across Spring, Klein, Champions, and north Houston who refuse to compromise on quality.",
-    "We believe that effective skincare is both an art and a science. Every treatment begins with a comprehensive skin analysis and consultation, ensuring that your experience is as unique as your skin.",
-    "Our state-of-the-art facility combines medical-grade technology with the serene ambiance of a luxury day spa, creating an environment where you can truly relax while achieving transformative results.",
+    "Led by Dr. Betzy Lara-Perdue, North Forest Family Dental Care has proudly served The Woodlands, Conroe, Montgomery, and the communities north of Houston since 2004. We pair the latest dental technology with the kind of unhurried, personal care families deserve.",
+    "We welcome patients of every age — from a child's very first checkup to lifelong smile care — and we work hard to keep our office calm, friendly, and upbeat so every appointment feels easy from start to finish.",
+    "Our services are available in English and Spanish, because we believe excellent dental care should feel comfortable and clear for everyone who walks through our door.",
   ],
-  aboutPillarsTitle: "Why Clients Trust Us",
-  aboutPillarsSubtitle: "Four pillars that define every experience at LIV Med Spa",
+  aboutPillarsTitle: "Why Families Trust Us",
+  aboutPillarsSubtitle: "Four things you can count on at every North Forest visit",
   aboutPillars: [
     {
       icon: "Award",
-      title: "Expertise",
-      description: "Licensed aestheticians with advanced certifications in medical-grade treatments",
+      title: "Experience",
+      description: "20+ years caring for north Houston families, with technology and techniques kept fully current",
     },
     {
       icon: "Heart",
-      title: "Personalization",
-      description: "No cookie-cutter facials. Every treatment is tailored to your skin's unique needs",
+      title: "Comfort",
+      description: "A calm, judgment-free atmosphere designed to put even nervous patients at ease",
     },
     {
       icon: "MapPin",
-      title: "Local Focus",
-      description: "Proudly serving Spring, Klein, Champions, and north Houston communities",
+      title: "Local Roots",
+      description: "Proudly serving The Woodlands, Conroe, Montgomery, and surrounding communities",
     },
     {
       icon: "Users",
-      title: "Results",
-      description: "Visible improvements from the first session, with progressive long-term benefits",
+      title: "Whole-Family Care",
+      description: "One trusted dental home for every age, with services available in English and Spanish",
     },
   ],
   aboutTestimonialSnippet: {
-    quote: "The best med spa experience in Spring. My skin has never looked better.",
-    attribution: "Verified Client, Champions Area",
+    quote: "The whole staff is amazing, and everything is explained before anything is done. We recommend them to everyone.",
+    attribution: "Verified Patient, The Woodlands",
   },
-  heroLocationBadge: "Spring, TX • Champion Forest",
-  heroHeadline: ["Luxury Facials &", "Aesthetic Excellence", "in Spring, TX"],
+  heroLocationBadge: "The Woodlands, TX • College Park",
+  heroHeadline: ["Gentle Family Dentistry", "for Every Smile", "in The Woodlands, TX"],
   heroDescription:
-    "Experience transformative skincare at LIV Med Spa. Medical-grade treatments, personalized care, and visible results in the heart of Champion Forest.",
-  heroCtaPrimary: "Book Your Free Consultation",
+    "Warm, honest, whole-family dental care from Dr. Betzy Lara-Perdue and the North Forest team — serving The Woodlands and north Houston since 2004.",
+  heroCtaPrimary: "Book Your Appointment",
   heroCtaSecondary: "Explore Services",
-  heroSocialProof: "Loved by clients in Champion Forest, Klein & north Houston",
-  servicesLabel: "Our Treatments",
-  servicesTitle: "Premium Services in Spring, TX",
+  heroSocialProof: "Trusted by families across The Woodlands, Conroe & Montgomery",
+  servicesLabel: "Our Services",
+  servicesTitle: "Complete Dental Care in The Woodlands, TX",
   servicesSubtitle:
-    "From rejuvenating facials to advanced body treatments, every service is delivered with precision and care.",
+    "From routine cleanings to implants and cosmetic care, your whole family's dental needs are handled under one roof.",
   servicesCardCta: "Learn More",
   servicesCta: "View All Services",
-  whyChooseLabel: "Why LIV Med Spa",
-  whyChooseTitle: ["The Preferred Med Spa in ", "Spring, TX"],
+  whyChooseLabel: "Why North Forest",
+  whyChooseTitle: ["The Family Dentist Families ", "Stay With"],
   whyChooseDescription:
-    "Clients from Champion Forest, Klein, and north Houston choose LIV for our unwavering commitment to safety, results, and luxury. We combine clinical expertise with a serene spa experience.",
-  testimonialsLabel: "Client Love",
-  testimonialsTitle: "Trusted in Spring & North Houston",
+    "Families across The Woodlands, Conroe, and Montgomery choose North Forest for gentle, honest care they can trust — visit after visit, generation after generation.",
+  testimonialsLabel: "Patient Love",
+  testimonialsTitle: "Loved by Families in The Woodlands",
   testimonialsSubtitle:
-    "Real results from real clients across Champion Forest, Klein, and The Woodlands.",
-  contactTitle: ["Visit Our ", "Spring, TX", " Location"],
+    "Real words from real patients across The Woodlands, Conroe, and Montgomery.",
+  contactTitle: ["Visit Our ", "The Woodlands", " Office"],
   contactSubtitle:
-    "Ready to begin your transformation? Reach out to schedule your complimentary consultation.",
+    "Ready to make North Forest your family's dental home? Reach out and we'll get you scheduled.",
   contactFormTitle: "Get in Touch",
-  contactFormTitle2: "Send a Message",
-  contactFormSubtitle: "We typically respond within 2 business hours.",
-  bookTitle: ["Book Your ", "Free Consultation"],
+  contactFormTitle2: "Send Us a Message",
+  contactFormSubtitle: "We typically respond within one business day.",
+  bookTitle: ["Book Your ", "Appointment"],
   bookSubtitle:
-    "Begin your journey to radiant skin. Our complimentary consultations include a comprehensive skin analysis and personalized treatment plan.",
+    "New patients welcome. Tell us a little about what you need and your preferred time, and our team will confirm your visit.",
   footerDescription:
-    "Luxury med spa and facial treatments in Spring, TX. Serving Champion Forest, Klein, Champions, and north Houston with medical-grade aesthetic care.",
+    "Gentle family dentistry in The Woodlands, TX. Serving The Woodlands, Conroe, Montgomery, and north Houston with honest, whole-family dental care since 2004.",
   footerServiceAreaLabel: "Service Area",
-  footerServiceAreaText: "Spring, Klein, Champions, The Woodlands, and north Houston, TX.",
+  footerServiceAreaText: "The Woodlands, Conroe, Montgomery, Spring, and north Houston, TX.",
   navCtaDesktop: "Book Now",
-  navCtaMobile: "Book Free Consultation",
+  navCtaMobile: "Book Appointment",
   leadCaptureThankYouTitle: "Thank You!",
   leadCaptureThankYouMessage:
-    "We have received your inquiry and will contact you within 2 business hours to confirm your consultation.",
+    "We've received your request and our team will reach out within one business day to confirm your appointment.",
   leadCapturePrivacyText:
-    "By submitting, you agree to be contacted about our services. We never share your information.",
-  leadCaptureSubmitButton: "Request Consultation",
+    "By submitting, you agree to be contacted about your dental care. We never share your information.",
+  leadCaptureSubmitButton: "Request Appointment",
   leadCaptureLabels: {
     name: "Full Name",
     email: "Email",
@@ -413,14 +420,14 @@ export const business: Business = {
   leadCapturePlaceholders: {
     name: "Jane Doe",
     email: "jane@email.com",
-    phone: "(346) 555-0123",
-    message: "Tell us about your skin goals or concerns...",
+    phone: "(936) 555-0123",
+    message: "Tell us what you're looking for or any concerns...",
   },
-  bookingThankYouTitle: "Consultation Requested",
+  bookingThankYouTitle: "Appointment Requested",
   bookingThankYouMessage:
-    "Thank you, {name}. We have received your request for {service} on {date} at {time}.",
+    "Thank you, {name}. We've received your request for {service} on {date} at {time}.",
   bookingConfirmationMessage:
-    "Our team at LIV Med Spa will call you within 24 hours at {phone} to confirm your appointment.",
+    "Our team at North Forest Family Dental Care will call you within one business day at {phone} to confirm your appointment.",
   bookingStep1Title: "Your Information",
   bookingStep1Button: "Continue to Scheduling",
   bookingStep2Title: "Select Service & Time",
@@ -437,24 +444,24 @@ export const business: Business = {
   },
   bookingPlaceholders: {
     name: "Jane Doe",
-    phone: "(346) 555-0123",
+    phone: "(936) 555-0123",
     email: "jane@email.com",
-    notes: "Any skin concerns or questions?",
+    notes: "Any concerns or questions for our team?",
   },
   schemaPriceRange: "$$",
   schemaGeo: {
-    latitude: 30.0794,
-    longitude: -95.4173,
+    latitude: 30.1668,
+    longitude: -95.4595,
   },
   schemaServiceRadiusMeters: "25000",
   schemaHours: {
-    weekdayOpen: "09:00",
-    weekdayClose: "19:00",
-    saturdayOpen: "09:00",
-    saturdayClose: "17:00",
+    weekdayOpen: "08:00",
+    weekdayClose: "17:00",
+    saturdayOpen: "00:00",
+    saturdayClose: "00:00",
   },
   colors: {
-    primary: "#C9A96E",
-    accent: "#D4A89A",
+    primary: "#0D9488",
+    accent: "#0F3D5C",
   },
 };
