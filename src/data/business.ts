@@ -1,8 +1,8 @@
 // src/data/business.ts
-// HeroBuilder DENTAL template — central data file.
+// HeroBuilder DENTAL template - central data file.
 // Seeded with real data from North Forest Family Dental Care (The Woodlands, TX).
 // To make a site for a different dental practice, edit ONLY the values in the
-// `business` object below. Do not change the interface (it defines the shape/types).
+// business object below. Do not change the interface (it defines the shape/types).
 //
 // NOTE: interface is identical to the med-spa template so components stay drop-in.
 
@@ -192,7 +192,7 @@ export const business: Business = {
   },
   email: "info@northforestfamilydentalcare.com",
   hours: {
-    mondayToFriday: "8:00 AM – 5:00 PM",
+    mondayToFriday: "8:00 AM - 5:00 PM",
     saturday: "Closed",
     sunday: "Closed",
   },
@@ -224,7 +224,7 @@ export const business: Business = {
     },
     {
       name: "Clear Aligners",
-      description: "Straighten your smile discreetly with comfortable, custom clear aligners — no brackets or wires.",
+      description: "Straighten your smile discreetly with comfortable, custom clear aligners - no brackets or wires.",
       icon: "Smile",
     },
     {
@@ -292,7 +292,7 @@ export const business: Business = {
       rating: 5,
     },
     {
-      text: "Very pleasant, professional work. My family started coming to North Forest years ago when we moved back to Texas — we've never changed. They spent a lot of time explaining what they were doing and making sure my teeth felt right. Left confident the job was done right.",
+      text: "Very pleasant, professional work. My family started coming to North Forest years ago when we moved back to Texas - we've never changed. They spent a lot of time explaining what they were doing and making sure my teeth felt right. Left confident the job was done right.",
       author: "Padma",
       location: "Conroe, TX",
       rating: 5,
@@ -334,10 +334,10 @@ export const business: Business = {
   ],
   aboutHeadline: ["Trusted Family Dentistry in ", "The Woodlands"],
   aboutIntro:
-    "North Forest Family Dental Care was built on a simple belief: great dental care should feel warm, honest, and easy — for every member of your family.",
+    "North Forest Family Dental Care was built on a simple belief: great dental care should feel warm, honest, and easy - for every member of your family.",
   aboutStory: [
     "Led by Dr. Betzy Lara-Perdue, North Forest Family Dental Care has proudly served The Woodlands, Conroe, Montgomery, and the communities north of Houston since 2004. We pair the latest dental technology with the kind of unhurried, personal care families deserve.",
-    "We welcome patients of every age — from a child's very first checkup to lifelong smile care — and we work hard to keep our office calm, friendly, and upbeat so every appointment feels easy from start to finish.",
+    "We welcome patients of every age - from a child's very first checkup to lifelong smile care - and we work hard to keep our office calm, friendly, and upbeat so every appointment feels easy from start to finish.",
     "Our services are available in English and Spanish, because we believe excellent dental care should feel comfortable and clear for everyone who walks through our door.",
   ],
   aboutPillarsTitle: "Why Families Trust Us",
@@ -368,10 +368,10 @@ export const business: Business = {
     quote: "The whole staff is amazing, and everything is explained before anything is done. We recommend them to everyone.",
     attribution: "Verified Patient, The Woodlands",
   },
-  heroLocationBadge: "The Woodlands, TX • College Park",
+  heroLocationBadge: "The Woodlands, TX - College Park",
   heroHeadline: ["Gentle Family Dentistry", "for Every Smile", "in The Woodlands, TX"],
   heroDescription:
-    "Warm, honest, whole-family dental care from Dr. Betzy Lara-Perdue and the North Forest team — serving The Woodlands and north Houston since 2004.",
+    "Warm, honest, whole-family dental care from Dr. Betzy Lara-Perdue and the North Forest team - serving The Woodlands and north Houston since 2004.",
   heroCtaPrimary: "Book Your Appointment",
   heroCtaSecondary: "Explore Services",
   heroSocialProof: "Trusted by families across The Woodlands, Conroe & Montgomery",
@@ -384,7 +384,7 @@ export const business: Business = {
   whyChooseLabel: "Why North Forest",
   whyChooseTitle: ["The Family Dentist Families ", "Stay With"],
   whyChooseDescription:
-    "Families across The Woodlands, Conroe, and Montgomery choose North Forest for gentle, honest care they can trust — visit after visit, generation after generation.",
+    "Families across The Woodlands, Conroe, and Montgomery choose North Forest for gentle, honest care they can trust - visit after visit, generation after generation.",
   testimonialsLabel: "Patient Love",
   testimonialsTitle: "Loved by Families in The Woodlands",
   testimonialsSubtitle:
